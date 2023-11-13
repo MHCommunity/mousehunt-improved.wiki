@@ -1,2 +1,23 @@
 These are copy & pasteable CSS snippets you can add to the [Custom CSS option](https://www.mousehuntgame.com/preferences.php?tab=mousehunt-improved-settings#mousehunt-improved-settings-mousehunt-improved-settings-overrides-override-styles) to override specific style changes.
 
+***
+
+### Always show Auras on trap
+```
+.trapImageView-trapAura, .trapImageView-trapAura.active {
+    opacity: 1;
+}
+```
+
+### Vanilla Trap frame on Camp page
+```
+.campPage-trap .trapImageView {
+    background: #fff;
+    border: 1px solid #ceb7a6;
+    border-radius: 5px 3px;
+    margin: 0 auto;
+    width: 340px;
+    height: 340px;
+    margin-top: 5px;
+    margin-bottom: 63px;
+}```
