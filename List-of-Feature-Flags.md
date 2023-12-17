@@ -3,6 +3,7 @@ The [Feature Flags option](https://www.mousehuntgame.com/preferences.php?tab=mou
 ### List of Flags
 
 - `debug` Enables debugging features & `console.log`s.
+  - `debug-dialog` (for popups), `debug-navigation` (for page changes and travel), `debug-request` (for ajax requests), `debug-events` (for all other events), or `debug-all` (for all of the above) will output debug information helpful for development.
 - `lgs-reminder-exact` Will change the Lucky Golden Shield Duration & Reminder display to include seconds.
 - `lol-gottem` Enables an easter egg to troll yourself.
 - `twitter` Adds a no-op `twttr` object to the window and a no-op `hg.classes.SocialLink`. This is to avoid console errors if you're using an extension such as [Ghostery](https://www.ghostery.com/) that blocks social media trackers.
