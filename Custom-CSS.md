@@ -18,4 +18,16 @@ These are copy & pasteable CSS snippets you can add to the [Custom CSS option](h
     height: 340px;
     margin-top: 5px;
     margin-bottom: 63px;
-}```
+}
+```
+
+### Resetting order of Inbox items
+```
+#messengerUINotification .tabs a[data-tab="general"],
+#messengerUINotification .tabs a[data-tab="daily_draw"],
+#messengerUINotification .tabs a[data-tab="friend_requests"],
+#messengerUINotification .tabs a[data-tab="marketplace"],
+#messengerUINotification .tabs a[data-tab="news"] {
+  order: unset;
+}
+```
