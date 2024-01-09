@@ -12,5 +12,6 @@ The [Feature Flags option](https://www.mousehuntgame.com/preferences.php?tab=mou
   - `no-links` to remove the added links in the Help and Kingdom menus.
   - `no-update-notifications` to remove the update notifications added to the inbox.
 - `birthday-horn` Changes your horn to the Birthday themed horn.
+- `great-winter-hunt-horn` Changes your horn to the Great Winter Hunt themed horn.
 - `halloween-horn` Changes your horn to the Halloween themed horn.
 - `lunar-new-year-horn` Changes your horn to the Lunar New Year themed horn.
