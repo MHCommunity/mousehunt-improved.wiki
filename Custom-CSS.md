@@ -1,14 +1,16 @@
 These are copy & pasteable CSS snippets you can add to the [Custom CSS option](https://www.mousehuntgame.com/preferences.php?tab=mousehunt-improved-settings#mousehunt-improved-settings-mousehunt-improved-settings-overrides-override-styles) to override specific style changes.
 
 ### Always show Auras on trap
-```
+
+```css
 .trapImageView-trapAura, .trapImageView-trapAura.active {
     opacity: 1;
 }
 ```
 
 ### Vanilla Trap frame on Camp page
-```
+
+```css
 .campPage-trap .trapImageView {
     background: #fff;
     border: 1px solid #ceb7a6;
@@ -22,7 +24,8 @@ These are copy & pasteable CSS snippets you can add to the [Custom CSS option](h
 ```
 
 ### Resetting order of Inbox items
-```
+
+```css
 #messengerUINotification .tabs a[data-tab="general"],
 #messengerUINotification .tabs a[data-tab="daily_draw"],
 #messengerUINotification .tabs a[data-tab="friend_requests"],
