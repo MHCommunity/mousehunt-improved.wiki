@@ -3,14 +3,8 @@ The [Feature Flags option](https://www.mousehuntgame.com/preferences.php?tab=mou
 ## Beta Features
 
 - `better-maps-helper` Adds the map to the Camp menu dropdown and shows an unhelpful display of the map data.
-- `favorite-setups` Save and arm setups.
 - `journal-icons` Adds a small item image to a few different loot drops in the journal.
 - `raffle` Adds a 'Return Raffles` button to the Daily Draw inbox. 
-
-#### Custom Horn
-  - `birthday-horn` Changes your horn to the Birthday themed horn.
-  - `great-winter-hunt-horn` Changes your horn to the Great Winter Hunt themed horn.
-  - `halloween-horn` Changes your horn to the Halloween themed horn.
 
 ## Fun
 - `lol-gottem` Enables an easter egg to troll yourself.
