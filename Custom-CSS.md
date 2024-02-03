@@ -34,3 +34,17 @@ These are copy & pasteable CSS snippets you can add to the [Custom CSS option](h
   order: unset;
 }
 ```
+
+### No tabs or wrapper for Journal
+
+```css
+.campPage-tabs-tabRow {
+    display: none;
+}
+
+.campPage-tabs-tabContentContainer {
+    background-color: transparent;
+    border: navajowhite;
+    box-sizing: none;
+}
+```
