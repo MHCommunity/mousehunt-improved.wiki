@@ -44,6 +44,6 @@ These are copy & pasteable CSS snippets you can add to the [Custom CSS option](h
 
 .campPage-tabs-tabContentContainer {
     background-color: transparent;
-    border: navajowhite;
+    border: none;
 }
 ```
