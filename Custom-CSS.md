@@ -31,7 +31,7 @@ These are copy & pasteable CSS snippets you can add to the [Custom CSS option](h
 #messengerUINotification .tabs a[data-tab="friend_requests"],
 #messengerUINotification .tabs a[data-tab="marketplace"],
 #messengerUINotification .tabs a[data-tab="news"] {
-  order: unset;
+    order: unset;
 }
 ```
 
@@ -45,5 +45,6 @@ These are copy & pasteable CSS snippets you can add to the [Custom CSS option](h
 .campPage-tabs-tabContentContainer {
     background-color: transparent;
     border: none;
+    box-shadow: none;
 }
 ```
