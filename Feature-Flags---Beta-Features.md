@@ -3,11 +3,8 @@ The [Feature Flags option](https://www.mousehuntgame.com/preferences.php?tab=mou
 ## Beta Features
 
 - `better-maps-helper` Adds the map to the Camp menu dropdown and shows an ~~helpful`` unfinished display of the map data.
-- `journal-icons` Adds a small item image to a few different loot drops in the journal.
-- `journal-icons-all` Adds a small item image to all loot drops in the journal.
-<!-- - `journal-list` Updates the loot drops to be a bulleted list. (Requires Better Journal).-->
 - `raffle` Adds a 'Return Raffles` button to the Daily Draw inbox. 
-<!-- - `ssdb-teeth` Adds a toothlet counter to the Signature Series Denture Base. -->
+- `ssdb-teeth` Adds a toothlet counter to the Signature Series Denture Base.
 
 ## Module Changes
 - `lgs-reminder-exact` Will change the Lucky Golden Shield Duration & Reminder display to include seconds.
