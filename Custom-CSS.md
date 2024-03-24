@@ -48,3 +48,11 @@ These are copy & pasteable CSS snippets you can add to the [Custom CSS option](h
     box-shadow: none;
 }
 ```
+
+### Restore Community tab in top menu
+
+```css
+.mousehuntHeaderView-gameTabs .community {
+    display: block;
+}
+```
