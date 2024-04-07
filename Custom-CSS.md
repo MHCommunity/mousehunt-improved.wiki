@@ -1,4 +1,4 @@
-These are copy & pasteable CSS snippets you can add to the [Custom CSS option](https://www.mousehuntgame.com/preferences.php?tab=mousehunt-improved-settings#mousehunt-improved-settings-mousehunt-improved-settings-overrides-override-styles) to override specific style changes.
+These are copy & paste-able CSS snippets you can add to the [Custom Styles option](https://www.mousehuntgame.com/preferences.php?tab=mousehunt-improved-settings#mousehunt-improved-settings-mousehunt-improved-settings-overrides-override-styles) to override specific style changes.
 
 ### Always show Auras on trap
 
@@ -54,5 +54,13 @@ These are copy & pasteable CSS snippets you can add to the [Custom CSS option](h
 ```css
 .mousehuntHeaderView-gameTabs .community {
     display: block;
+}
+```
+
+### Revert "Next Hunt" text change
+
+```css
+.huntersHornView__timer.huntersHornView__timer.countdown::after {
+    content: "";
 }
 ```
