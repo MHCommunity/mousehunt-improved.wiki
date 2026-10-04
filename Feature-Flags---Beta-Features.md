@@ -1,1 +1,0 @@
-Moved to [docs/feature-flags.md](https://github.com/MHCommunity/mousehunt-improved/blob/main/docs/feature-flags.md)
